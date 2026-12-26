@@ -1,0 +1,51 @@
+{
+ "video": "tall60.mp4",
+ "w": 720,
+ "h": 1280,
+ "fps": 60.0,
+ "frames": 150,
+ "looked": [
+  0,
+  149
+ ],
+ "seconds": [
+  {
+   "sec": 0,
+   "images": [
+    "sec_000_1.jpg",
+    "sec_000_2.jpg"
+   ],
+   "frames": 60,
+   "changing": 60,
+   "cuts": []
+  },
+  {
+   "sec": 1,
+   "images": [
+    "sec_001_1.jpg",
+    "sec_001_2.jpg"
+   ],
+   "frames": 60,
+   "changing": 60,
+   "cuts": []
+  },
+  {
+   "sec": 2,
+   "images": [
+    "sec_002.jpg"
+   ],
+   "frames": 30,
+   "changing": 30,
+   "cuts": []
+  }
+ ],
+ "shots": [
+  {
+   "no": 1,
+   "start": 0,
+   "end": 149,
+   "frames": 150,
+   "sec": 2.5
+  }
+ ]
+}

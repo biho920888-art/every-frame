@@ -1,0 +1,101 @@
+{
+ "video": "known.mp4",
+ "w": 640,
+ "h": 360,
+ "fps": 30.0,
+ "frames": 105,
+ "looked": [
+  0,
+  104
+ ],
+ "seconds": [
+  {
+   "sec": 0,
+   "images": [
+    "sec_000.jpg"
+   ],
+   "frames": 30,
+   "changing": 14,
+   "cuts": [
+    13
+   ]
+  },
+  {
+   "sec": 1,
+   "images": [
+    "sec_001.jpg"
+   ],
+   "frames": 30,
+   "changing": 8,
+   "cuts": [
+    33,
+    40
+   ]
+  },
+  {
+   "sec": 2,
+   "images": [
+    "sec_002.jpg"
+   ],
+   "frames": 30,
+   "changing": 19,
+   "cuts": [
+    71,
+    80
+   ]
+  },
+  {
+   "sec": 3,
+   "images": [
+    "sec_003.jpg"
+   ],
+   "frames": 15,
+   "changing": 15,
+   "cuts": []
+  }
+ ],
+ "shots": [
+  {
+   "no": 1,
+   "start": 0,
+   "end": 12,
+   "frames": 13,
+   "sec": 0.43
+  },
+  {
+   "no": 2,
+   "start": 13,
+   "end": 32,
+   "frames": 20,
+   "sec": 0.67
+  },
+  {
+   "no": 3,
+   "start": 33,
+   "end": 39,
+   "frames": 7,
+   "sec": 0.23
+  },
+  {
+   "no": 4,
+   "start": 40,
+   "end": 70,
+   "frames": 31,
+   "sec": 1.03
+  },
+  {
+   "no": 5,
+   "start": 71,
+   "end": 79,
+   "frames": 9,
+   "sec": 0.3
+  },
+  {
+   "no": 6,
+   "start": 80,
+   "end": 104,
+   "frames": 25,
+   "sec": 0.83
+  }
+ ]
+}

@@ -1,7 +1,0 @@
-videos/*
-!videos/.gitkeep
-work/
-__pycache__/
-.venv/
-.DS_Store
-._*
