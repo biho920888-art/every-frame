@@ -59,7 +59,7 @@ pip3 install -r requirements.txt
 | 這是我剪的，跟那支差在哪 | 兩支都攤開，比每顆的長度和密度 |
 | 你看錯了，那是甩鏡頭 | 重新打開那張圖確認，再改筆記 |
 
-規則整理好，想直接剪：用 [帥剪 shuai-cut](https://github.com/biho920888-art/shuai-cut)，把 `規則.md` 一起丟給它。
+規則整理好，想直接剪：用 [帥剪 shuai-cut](https://github.com/biho920888-art/shuai-cut)，把 `rules.md` 一起丟給它。
 
 ## 常見問題
 
